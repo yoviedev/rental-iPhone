@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Sewa iPhone terpercaya untuk berbagai keperluan: content creator, traveling, presentasi, atau uji coba. Rental iPhone harian/mingguan/bulanan.">
+  <title>iRent | Rental iPhone Premium & Terpercaya</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <h1>iRent</h1>
+      <span>Rental iPhone • Official Partner</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#devices">Unit iPhone</a></li>
+      <li><a href="#whyus">Keunggulan</a></li>
+      <li><a href="#booking" class="btn-rent-nav">Sewa Sekarang</a></li>
+    </ul>
+  </nav>
+
+  <!-- hero section -->
+  <div id="home">
+    <div class="hero">
+      <div class="hero-text">
+        <div class="badge"><i class="fas fa-check-circle"></i> Sewa iPhone Terpercaya</div>
+        <h2>Rent your style.<br>iPhone kekinian.</h2>
+        <p>Dapatkan iPhone terbaru untuk konten kreatif, meeting, traveling, atau uji coba. Fleksibel harian, mingguan, bulanan. All unit original & garansi.</p>
+        <div>
+          <a href="#devices" class="btn">Lihat Unit <i class="fas fa-arrow-right"></i></a>
+          <a href="#booking" class="btn btn-outline">Booking Cepat</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><h4>350+</h4><span>Pelanggan puas</span></div>
+          <div class="stat-item"><h4>24/7</h4><span>Dukungan</span></div>
+          <div class="stat-item"><h4>14+</h4><span>Tipe iPhone</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://placehold.co/500x420/f5f5f7/333?text=iPhone+15+Pro+Series" alt="iPhone 15 Pro Max">
+      </div>
+    </div>
+  </div>
+
+  <!-- DAFTAR IPHONE RENTAL (kategori dan nama) -->
+  <div id="devices">
+    <h2 class="section-title">📱 Pilihan iPhone Premium</h2>
+    <p class="subhead">Sewa iPhone berbagai seri, kondisi mulus, baterai sehat, dan ready stock.</p>
+    <div class="device-grid" id="deviceList"></div>
+  </div>
+
+  <!-- Keunggulan -->
+  <div id="whyus" class="whyus">
+    <h2 style="font-size: 1.9rem;">✨ Kenapa pilih iRent?</h2>
+    <div class="features">
+      <div class="feature"><i class="fas fa-shield-alt"></i><h3>Garansi 100%</h3><p>Unit original, bebas icloud, garansi 1 bulan</p></div>
+      <div class="feature"><i class="fas fa-truck-fast"></i><h3>Free Delivery</h3><p>Area Jabodetabek & kota besar</p></div>
+      <div class="feature"><i class="fas fa-hand-sparkles"></i><h3>Bersih & Siap Pakai</h3><p>Sterilisasi tiap unit sebelum sewa</p></div>
+      <div class="feature"><i class="fas fa-clock"></i><h3>Sewa Fleksibel</h3><p>Harian, Mingguan, Bulanan</p></div>
+    </div>
+  </div>
+
+  <!-- Form pemesanan / rental -->
+  <div id="booking">
+    <div class="booking-form">
+      <h2 style="margin-bottom: 16px;">📝 Form Pemesanan Rental</h2>
+      <p style="margin-bottom: 28px;">Isi data diri & pilih unit iPhone favorit, tim kami akan menghubungi dalam <30 menit.</p>
+      <form id="rentalForm">
+        <div class="form-group">
+          <input type="text" id="fullName" placeholder="Nama lengkap" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="phone" placeholder="Nomor WhatsApp / Telepon" required>
+        </div>
+        <div class="form-group">
+          <select id="deviceSelect" required>
+            <option value="">Pilih unit iPhone</option>
+            <option value="iPhone 14">iPhone 14 - Rp 85k/hari</option>
+            <option value="iPhone 14 Pro">iPhone 14 Pro - Rp 110k/hari</option>
+            <option value="iPhone 15">iPhone 15 - Rp 100k/hari</option>
+            <option value="iPhone 15 Pro">iPhone 15 Pro - Rp 135k/hari</option>
+            <option value="iPhone 15 Pro Max">iPhone 15 Pro Max - Rp 160k/hari</option>
+            <option value="iPhone 13">iPhone 13 - Rp 70k/hari</option>
+            <option value="iPhone 12">iPhone 12 - Rp 55k/hari</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <select id="duration" required>
+            <option value="">Durasi Sewa</option>
+            <option value="1 hari">1 hari</option>
+            <option value="3 hari">3 hari</option>
+            <option value="7 hari (Mingguan)">7 hari (Mingguan) - diskon 10%</option>
+            <option value="14 hari">14 hari</option>
+            <option value="30 hari (Bulanan)">30 hari (Bulanan) - diskon 15%</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea rows="2" placeholder="Catatan tambahan (opsional) : alamat, kebutuhan khusus"></textarea>
+        </div>
+        <button type="submit" class="btn btn-submit"><i class="fas fa-calendar-check"></i> Kirim Permintaan Sewa</button>
+      </form>
+      <p style="font-size: 0.75rem; margin-top: 20px; color: #8e8e93;">*Demo statis, data tidak dikirim ke server. Simulasi pemesanan.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div style="display: flex; justify-content: center; gap: 24px; margin-bottom: 16px;">
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-whatsapp"></i>
+    <i class="fab fa-tiktok"></i>
+  </div>
+  <p>© 2025 iRent — Rental iPhone Premium & Legal. Sewa mudah, aman, dan cepat.</p>
+  <p style="margin-top: 12px;">Jl. Teknologi No. 88, Jakarta | CS: +62 812-3456-7890</p>
+</footer>
+
+<!-- modal notifikasi -->
+<div class="modal-message" id="toastMsg">✨ Permintaan diterima, CS akan kontak Anda</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

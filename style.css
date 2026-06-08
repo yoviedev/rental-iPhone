@@ -1,0 +1,440 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #fafafc;
+      color: #1c1c1e;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* navbar */
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 1px solid #e9e9ef;
+    }
+    .logo {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .logo h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #1d1d1f, #3a3a44);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      font-weight: 500;
+      color: #8e8e93;
+      font-size: 0.8rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2c2c2e;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: #007aff;
+    }
+    .btn-rent-nav {
+      background: #007aff;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 40px;
+      font-weight: 600;
+    }
+
+    /* hero */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3rem;
+      padding: 60px 0 40px;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text .badge {
+      background: #e9f0ff;
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #007aff;
+      margin-bottom: 20px;
+    }
+    .hero-text h2 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+      color: #000;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      color: #5c5c5e;
+      margin-bottom: 2rem;
+      max-width: 500px;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 28px;
+      margin-top: 24px;
+    }
+    .stat-item h4 {
+      font-size: 1.5rem;
+      font-weight: 800;
+    }
+    .btn {
+      display: inline-block;
+      background: #007aff;
+      color: white;
+      padding: 14px 32px;
+      border-radius: 44px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      box-shadow: 0 8px 18px rgba(0,122,255,0.2);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #007aff;
+      color: #007aff;
+      box-shadow: none;
+      margin-left: 16px;
+    }
+    .hero-img {
+      flex: 1;
+      text-align: center;
+      background: linear-gradient(145deg, #f2f2f7, #ffffff);
+      border-radius: 56px;
+      padding: 20px;
+    }
+    .hero-img img {
+      max-width: 100%;
+      border-radius: 38px;
+    }
+
+    /* kategori iphone */
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 56px 0 24px 0;
+    }
+    .subhead {
+      color: #666;
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+    .device-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 32px;
+      margin: 32px 0;
+    }
+    .device-card {
+      background: white;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+      transition: all 0.25s ease;
+      border: 1px solid #efeff4;
+    }
+    .device-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+    }
+    .device-img {
+      background: #f5f5f7;
+      text-align: center;
+      padding: 36px 0;
+      font-size: 4rem;
+    }
+    .device-info {
+      padding: 20px 22px 26px;
+    }
+    .device-title {
+      font-size: 1.6rem;
+      font-weight: 800;
+      display: flex;
+      justify-content: space-between;
+    }
+    .device-spec {
+      font-size: 0.85rem;
+      color: #8e8e93;
+      margin: 8px 0 12px;
+    }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin: 18px 0 16px;
+      flex-wrap: wrap;
+    }
+    .price {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #007aff;
+    }
+    .price small {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #6c6c70;
+    }
+    .btn-order {
+      background: #f2f2f7;
+      border: none;
+      width: 100%;
+      padding: 14px;
+      border-radius: 60px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: inherit;
+      color: #007aff;
+    }
+    .btn-order:hover {
+      background: #007aff;
+      color: white;
+    }
+
+    /* why us */
+    .whyus {
+      background: #ffffff;
+      border-radius: 48px;
+      padding: 48px 32px;
+      margin: 40px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+      border: 1px solid #eeeef2;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: space-between;
+      margin-top: 32px;
+    }
+    .feature {
+      flex: 1;
+      text-align: center;
+    }
+    .feature i {
+      font-size: 2.2rem;
+      background: #eef4fe;
+      padding: 16px;
+      border-radius: 60px;
+      color: #007aff;
+    }
+
+    /* form pemesanan (simulasi) */
+    .booking-form {
+      background: #fff;
+      border-radius: 36px;
+      padding: 36px 32px;
+      margin: 40px 0 30px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 28px;
+      border: 1px solid #dddde3;
+      font-family: inherit;
+      font-size: 1rem;
+      background: #fefefe;
+    }
+    .booking-form .btn-submit {
+      background: #007aff;
+      width: 100%;
+      font-size: 1.1rem;
+      margin-top: 12px;
+    }
+
+    footer {
+      background: #1c1c1e;
+      color: #aeaeae;
+      margin-top: 60px;
+      padding: 40px 0 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero {
+        gap: 2rem;
+      }
+      .hero-text h2 {
+        font-size: 2.4rem;
+      }
+      .hero-text p {
+        max-width: 100%;
+      }
+      .hero-stats {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .features {
+        gap: 20px;
+      }
+      .device-grid {
+        gap: 20px;
+      }
+      .booking-form {
+        padding: 30px 24px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 18px;
+      }
+      .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+      }
+      .nav-links {
+        flex-direction: column;
+        gap: 14px;
+        width: 100%;
+        align-items: stretch;
+      }
+      .nav-links a {
+        display: inline-flex;
+        justify-content: center;
+        width: 100%;
+        padding: 12px 0;
+        border-radius: 999px;
+        background: rgba(0,122,255,0.08);
+      }
+      .hero {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .hero-img {
+        padding: 16px;
+        border-radius: 28px;
+      }
+      .hero-text h2 {
+        font-size: 2rem;
+      }
+      .hero-text p {
+        margin-bottom: 1.5rem;
+      }
+      .hero-stats {
+        align-items: stretch;
+      }
+      .hero-stats .stat-item {
+        width: 100%;
+        text-align: left;
+      }
+      .features {
+        flex-direction: column;
+      }
+      .feature {
+        text-align: left;
+      }
+      .booking-form {
+        padding: 28px 20px;
+      }
+      .btn {
+        width: 100%;
+      }
+      .btn-outline {
+        margin-left: 0;
+        margin-top: 12px;
+      }
+      .device-img {
+        padding: 28px 0;
+      }
+      .device-info {
+        padding: 18px 18px 22px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .logo h1 {
+        font-size: 1.6rem;
+      }
+      .logo span {
+        font-size: 0.75rem;
+      }
+      .hero-text h2 {
+        font-size: 1.8rem;
+      }
+      .section-title {
+        font-size: 1.75rem;
+      }
+      .feature i {
+        font-size: 2rem;
+        padding: 14px;
+      }
+      .booking-form {
+        padding: 24px 16px;
+      }
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        padding: 12px 16px;
+      }
+      .btn-order {
+        padding: 14px 12px;
+      }
+      .price-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+    }
+    /* Modal (popup simpel) */
+    .modal-message {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) scale(0.9);
+      background: #1c1c1e;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 60px;
+      font-weight: 500;
+      opacity: 0;
+      transition: 0.2s;
+      pointer-events: none;
+      z-index: 1000;
+      font-size: 0.9rem;
+    }
